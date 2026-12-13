@@ -10,8 +10,6 @@ from chatbot.demo import load_conversation
 from chatbot.engine import read_pdf, stream_reply
 from chatbot.personas import PERSONAS, TURN_LIMIT
 
-import utils.transport
-import utils.session
 load_dotenv()
 SAMPLE_DOC = Path(__file__).parent / "sample_docs" / "wellness_guide.pdf"
 MODELS = ["gpt-4o-mini", "gpt-4o", "gpt-4.1-mini"]
